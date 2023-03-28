@@ -1,3 +1,13 @@
-When using the  WebXRFeaturesManager to enableFeature, you need to specify the name of the targetted desired feature, i.e., a name that represent cool interaction features like teleportation, walking-in-place locomotion and hand tracking.
+You are tasked to build a VR escape room game where users will move around freely to search for clues spatially distributed in a small room. Realness and cybersickness are important concerns and augmentation of movement speeds is known to induce more symptoms
 
-Write the name of the babylonjs API class that contains, as properties, this list of available feature names?
+What locomotion technique is best suited for this use case?
+
+1.tracking real movement in physical space
+
+2.joystick-based
+
+3.teleportation
+
+4.walking-in-place (WIP) with KatVR 360 slidemill
+
+5.walking-in-place (WIP) with HTC Vive HMD and trackers
