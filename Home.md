@@ -1,13 +1,15 @@
-Your UX team aims to enhance the sense of control and reduce self-consciousness, disorientation and nausea. They will run user studies before and after some key feature changes are made to your existing VR application.
+In the Google Cardboard HMD, you want to expand the horizontal FOV.
 
-What is/are the possible famous validated questionnaires to use in the user studies, pertinent to the aims above, to aid in design decisions for your UX team?
+What dimension(s) can you change to achieve this?
 
-1.Igroup Presence Questionnaire (IPQ)
+1.Eye relief
 
-2.Systems Usability Scale (SUS)
+2.Width of the physical display
 
-3.Flow State Scale (FSS)
+3.Height of the physical display
 
-4.Simulator Sickness Questionnaire (SSQ)
+4.Distance between the lenses and the physical display
 
-5.Virtual Reality Sickness Questionnaire (VRSQ)
+5.Focal length of the lenses
+
+6.IPD between the lenses
