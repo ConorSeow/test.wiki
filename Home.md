@@ -1,13 +1,5 @@
-In the Google Cardboard HMD, you want to make the generated virtual image look taller vertically.
-
-What dimension(s) can you change to achieve this?
-
-Distance between the lenses and the physical display
-Eye relief
-Width of the physical display
-Focal length of the lenses
-IPD between the lenses
-Height of the physical display
-
-
+Which interaction mechanic(s) do gaze-based interactions (like those found in the VR game Land's End) represent?
+body (excluding hands) gestures
+viewpoint control
+hand gestures
 
