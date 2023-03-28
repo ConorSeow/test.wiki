@@ -1,15 +1,3 @@
-In the Google Cardboard HMD, you want to expand the horizontal FOV.
+In your WebXR typescript-based app, you want to include and use the Mocha test framework only during development (and not during deployment).
 
-What dimension(s) can you change to achieve this?
-
-1.Eye relief
-
-2.Width of the physical display
-
-3.Height of the physical display
-
-4.Distance between the lenses and the physical display
-
-5.Focal length of the lenses
-
-6.IPD between the lenses
+Write the full command (no aliases or short forms) you will type into a command line interface in the project directory (containing package.json) that will fulfil the above requirement using NPM (package is named mocha in NPM).
