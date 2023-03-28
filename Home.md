@@ -1,13 +1,13 @@
-You are tasked to build a VR escape room game where users will move around freely to search for clues spatially distributed in a small room. Realness and cybersickness are important concerns and augmentation of movement speeds is known to induce more symptoms
+Your UX team aims to enhance the sense of control and reduce self-consciousness, disorientation and nausea. They will run user studies before and after some key feature changes are made to your existing VR application.
 
-What locomotion technique is best suited for this use case?
+What is/are the possible famous validated questionnaires to use in the user studies, pertinent to the aims above, to aid in design decisions for your UX team?
 
-1.tracking real movement in physical space
+1.Igroup Presence Questionnaire (IPQ)
 
-2.joystick-based
+2.Systems Usability Scale (SUS)
 
-3.teleportation
+3.Flow State Scale (FSS)
 
-4.walking-in-place (WIP) with KatVR 360 slidemill
+4.Simulator Sickness Questionnaire (SSQ)
 
-5.walking-in-place (WIP) with HTC Vive HMD and trackers
+5.Virtual Reality Sickness Questionnaire (VRSQ)
