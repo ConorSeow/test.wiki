@@ -1,13 +1,3 @@
-Which file should you amend in your WebXR project to downgrade the babylonjs package version to 5.25.0?
+When using the  WebXRFeaturesManager to enableFeature, you need to specify the name of the targetted desired feature, i.e., a name that represent cool interaction features like teleportation, walking-in-place locomotion and hand tracking.
 
-index.ts
-
-None of the answers are correct
-
-tsconfig,json
-
-webpack.config.js
-
-app.ts
-
-package.json
+Write the name of the babylonjs API class that contains, as properties, this list of available feature names?
