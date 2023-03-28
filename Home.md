@@ -1,8 +1,13 @@
-Which of the following is/are characteristic experiential dimensions of flow known in current research literature?
+In the Google Cardboard HMD, you want to make the generated virtual image look taller vertically.
 
-Realness
- Loss of self-consciousness
-  Effortlessness
-  Warped sense of time
- Involvement
- Sense of Control
+What dimension(s) can you change to achieve this?
+
+Distance between the lenses and the physical display
+Eye relief
+Width of the physical display
+Focal length of the lenses
+IPD between the lenses
+Height of the physical display
+
+
+
